@@ -1,0 +1,235 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KÉVOR — Women’s Refined Essentials for Modern Living</title>
+  <meta name="description" content="KÉVOR is a contemporary women's minimalist clothing house crafting quiet-luxury dresses, tailoring, knitwear, and timeless natural-fibre garments.">
+  <meta property="og:title" content="KÉVOR — Designed for the Everyday. Made to Stand Out.">
+  <meta property="og:description" content="Discover refined women's essentials crafted in organic cotton, European flax linen, mulberry silk, and extrafine merino wool.">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home" data-nav="home">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <!-- Editorial Split Hero Section (Inspired by Reference Image 2) -->
+    <section class="hero" aria-label="Featured Autumn Everyday Campaign">
+      <div class="hero__watermark" aria-hidden="true">COMFORT, DURABILITY, EVERYDAY</div>
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__media hero__animate">
+            <img
+              src="assets/images/banners/hero-camel-coat.jpg"
+              alt="Model wearing KÉVOR Camel Belted Wool-Blend Coat over black tailored trousers"
+              width="900"
+              height="1125"
+              fetchpriority="high"
+            >
+          </div>
+
+          <div class="hero__content">
+            <p class="eyebrow hero__eyebrow hero__animate">Autumn / Everyday 26</p>
+            <h1 class="hero__title hero__animate">Designed for the Everyday. Made to Stand Out.</h1>
+            <p class="hero__desc hero__animate">
+              Thoughtfully engineered womenswear crafted from heavyweight organic cotton, European flax linen, silk, and responsibly sourced wool. Timeless silhouettes built for quiet longevity.
+            </p>
+            <div class="hero__actions hero__animate">
+              <a href="shop.html" class="btn btn--primary">Shop Collection</a>
+              <a href="collections.html" class="btn btn--ghost">Discover More</a>
+            </div>
+          </div>
+        </div>
+
+        <p class="hero__statement hero__animate">Comfort, durability, and everyday architectural style.</p>
+      </div>
+    </section>
+
+    <!-- New Arrivals (Matching Reference Image 1 Product Grid Aesthetics) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Just Landed</p>
+            <h2 class="heading-xl" style="margin-top: 6px;">New Arrivals</h2>
+          </div>
+          <a href="shop.html?filter=new" class="section-header__link">View All New Arrivals</a>
+        </div>
+        <div class="product-grid" id="home-new-arrivals"></div>
+      </div>
+    </section>
+
+    <!-- Featured Collections (Dresses, Tops & Knitwear, Tailoring & Outerwear, New Arrivals, Core Essentials, Accessories) -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Curated Edits</p>
+            <h2 class="heading-xl" style="margin-top: 6px;">Featured Collections</h2>
+          </div>
+          <a href="collections.html" class="section-header__link">Explore All Collections</a>
+        </div>
+        <div class="collections-grid" id="home-collections-grid"></div>
+      </div>
+    </section>
+
+    <!-- Editorial Campaign — "Less, but Better." -->
+    <section class="section">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="editorial-split__media reveal">
+            <img src="assets/images/editorial/less-but-better.jpg" alt="KÉVOR neutral garments hanging on natural wood rail" loading="lazy" width="1400" height="900">
+          </div>
+          <div class="editorial-split__content reveal reveal--delay-1">
+            <p class="eyebrow">Design Ethos</p>
+            <h2 class="editorial-split__title">Less, but Better.</h2>
+            <p class="body-lg">
+              We strip away excess logos, fleeting micro-trends, and synthetic shortcuts to focus entirely on weight, drape, and proportion. Every garment is cut in deliberate small runs meant to anchor your wardrobe for years.
+            </p>
+            <div style="display:flex; gap:var(--space-5); align-items:center; flex-wrap:wrap; margin-top:var(--space-2);">
+              <a href="shop.html?collection=Seasonal" class="btn btn--primary">Explore Collection</a>
+              <a href="about.html" class="btn btn--ghost">Read Our Story</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Sellers & Trending -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Most Requested</p>
+            <h2 class="heading-xl" style="margin-top: 6px;">Best Sellers &amp; Trending</h2>
+          </div>
+          <a href="shop.html?sort=bestselling" class="section-header__link">Shop Best Sellers</a>
+        </div>
+        <div class="product-grid" id="home-best-sellers"></div>
+      </div>
+    </section>
+
+    <!-- Shop The Look -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Complete Outfit</p>
+            <h2 class="heading-xl" style="margin-top: 6px;">Shop the Look</h2>
+          </div>
+          <a href="shop.html?collection=Atelier" class="section-header__link">View Atelier Edit</a>
+        </div>
+        <div class="look-grid">
+          <div class="look-hero reveal">
+            <img src="assets/images/editorial/shop-the-look.jpg" alt="Complete women's look styled in KÉVOR pleated sandstone midi skirt and ivory blouse" loading="lazy" width="900" height="1125">
+          </div>
+          <div class="look-items reveal reveal--delay-1" id="home-shop-the-look"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Philosophy -->
+    <section class="section section--alt">
+      <div class="container">
+        <div style="max-width: 58ch; margin-bottom: var(--space-10);">
+          <p class="eyebrow">Our Philosophy</p>
+          <h2 class="heading-xl" style="margin-top: 8px;">Quiet craftsmanship built around natural fibres and enduring form.</h2>
+        </div>
+        <div class="philosophy-grid">
+          <div class="reveal">
+            <div class="philosophy-card__num">01</div>
+            <h3 class="philosophy-card__title">Certified Natural Fibres</h3>
+            <p class="body-sm">260gsm GOTS organic cotton, Belgian flax linen, and RWS extrafine merino wool chosen for breathability and tactile longevity.</p>
+          </div>
+          <div class="reveal reveal--delay-1">
+            <div class="philosophy-card__num">02</div>
+            <h3 class="philosophy-card__title">Architectural Proportion</h3>
+            <p class="body-sm">Refined shoulder drops, clean single-needle seams, and tonal trims tailored to pair seamlessly across every KÉVOR season.</p>
+          </div>
+          <div class="reveal reveal--delay-2">
+            <div class="philosophy-card__num">03</div>
+            <h3 class="philosophy-card__title">Small-Batch Production</h3>
+            <p class="body-sm">Measured, low-waste runs with fair partner ateliers—ensuring consistent fit, transparent sourcing, and zero overproduction.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram-Inspired Editorial Gallery -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Community &amp; Archive</p>
+            <h2 class="heading-lg" style="margin-top: 6px;">@kevorstudio</h2>
+          </div>
+          <a href="journal.html" class="section-header__link">Read the Journal</a>
+        </div>
+        <div class="gallery-grid">
+          <a href="shop.html?category=Trousers+%26+Skirts" class="gallery-tile">
+            <img src="assets/images/products/pleated-sand-skirt.jpg" alt="KÉVOR pleated sandstone atelier midi skirt look" loading="lazy">
+            <span class="gallery-tile__caption">Shop Skirts</span>
+          </a>
+          <a href="shop.html?collection=Essentials" class="gallery-tile">
+            <img src="assets/images/products/espresso-sweatshirt.jpg" alt="KÉVOR espresso French terry sweatshirt" loading="lazy">
+            <span class="gallery-tile__caption">Shop Lounge</span>
+          </a>
+          <a href="shop.html?category=Accessories" class="gallery-tile">
+            <img src="assets/images/collections/accessories-flatlay.jpg" alt="KÉVOR leather sneakers and accessories flatlay" loading="lazy">
+            <span class="gallery-tile__caption">Shop Accessories</span>
+          </a>
+          <a href="shop.html?category=Outerwear+%26+Blazers" class="gallery-tile">
+            <img src="assets/images/products/tailored-wool-blazer.jpg" alt="KÉVOR oversized wool blazer look" loading="lazy">
+            <span class="gallery-tile__caption">Shop Tailoring</span>
+          </a>
+          <a href="shop.html?collection=Seasonal" class="gallery-tile">
+            <img src="assets/images/editorial/atelier-rack.jpg" alt="KÉVOR studio neutral wardrobe rail" loading="lazy">
+            <span class="gallery-tile__caption">Explore Edit</span>
+          </a>
+          <a href="shop.html?category=Dresses" class="gallery-tile">
+            <img src="assets/images/products/ivory-turtleneck-set.jpg" alt="KÉVOR ivory merino knit and tailored skirt look" loading="lazy">
+            <span class="gallery-tile__caption">Shop Edit</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Band -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="newsletter-band reveal">
+          <p class="eyebrow">Private List</p>
+          <h2 class="heading-xl font-editorial" style="margin-top: 8px;">Notes from the Studio</h2>
+          <p class="body-sm" style="margin-top: var(--space-3);">
+            Receive early access to small-batch drops, seasonal lookbooks, and 15% off your first order.
+          </p>
+          <form class="newsletter-band__form" id="home-newsletter-form" novalidate>
+            <label for="home-newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="home-newsletter-email" class="newsletter-band__input" placeholder="Your email address" required>
+            <button type="submit" class="btn btn--primary">Subscribe</button>
+          </form>
+          <p class="caption" style="margin-top: var(--space-3);">Zero spam. Unsubscribe anytime.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <!-- GSAP loaded selectively on Homepage for refined editorial hero entrance -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="js/bundle.js" defer></script>
+</body>
+</html>

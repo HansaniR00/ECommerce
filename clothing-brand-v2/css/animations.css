@@ -1,0 +1,59 @@
+﻿/* ==========================================================================
+   KÉVOR — Subtle Editorial Motion & Reveals
+   ========================================================================== */
+
+@keyframes v2ToastIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes v2HotspotPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(114, 118, 91, 0.55); }
+  65% { box-shadow: 0 0 0 12px rgba(114, 118, 91, 0); }
+}
+
+@keyframes v2PageFade {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.v2-enter {
+  animation: v2PageFade 480ms var(--ease-editorial) both;
+}
+
+/* Editorial Scroll Reveal */
+.v2-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 720ms var(--ease-editorial), transform 720ms var(--ease-editorial);
+}
+
+.v2-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.v2-reveal--d1 { transition-delay: 90ms; }
+.v2-reveal--d2 { transition-delay: 180ms; }
+.v2-reveal--d3 { transition-delay: 270ms; }
+
+/* Editorial Image Clip Reveal */
+.v2-img-reveal {
+  overflow: hidden;
+}
+
+.v2-img-reveal img {
+  transition: transform 900ms var(--ease-editorial);
+}
+
+.v2-img-reveal:hover img {
+  transform: scale(1.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .v2-reveal, .v2-enter {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}

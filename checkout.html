@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — KÉVOR</title>
+  <meta name="description" content="Complete your demonstration order at KÉVOR with delivery and payment preferences.">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages/checkout.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="checkout">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content" class="page-enter">
+    <section class="container" id="checkout-page-container" style="padding-bottom: var(--space-20);">
+      <header class="page-header">
+        <p class="eyebrow">Order Details</p>
+        <h1 class="heading-xl" style="margin-top: 6px;">Checkout</h1>
+      </header>
+
+      <div class="demo-notice" style="margin-bottom: var(--space-8);">
+        <strong>Demonstration Checkout:</strong> This storefront is a front-end simulation. Do not enter real payment card details; no real charges or transmissions occur.
+      </div>
+
+      <div class="commerce-layout">
+        <form id="checkout-form" novalidate>
+          <!-- Contact Information -->
+          <div class="checkout-section">
+            <h2 class="checkout-section__title">1. Contact Information</h2>
+            <div class="form-grid">
+              <div class="form-group form-group--full">
+                <label class="form-label" for="checkout-name">Full Name *</label>
+                <input class="form-input" type="text" id="checkout-name" name="name" autocomplete="name" placeholder="e.g. Nadia Perera" required>
+                <span class="form-error" data-error-for="checkout-name"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="checkout-email">Email Address *</label>
+                <input class="form-input" type="email" id="checkout-email" name="email" autocomplete="email" placeholder="you@example.com" required>
+                <span class="form-error" data-error-for="checkout-email"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="checkout-phone">Mobile Number *</label>
+                <input class="form-input" type="tel" id="checkout-phone" name="phone" autocomplete="tel" placeholder="+94 77 123 4567" required>
+                <span class="form-error" data-error-for="checkout-phone"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Shipping Address -->
+          <div class="checkout-section">
+            <h2 class="checkout-section__title">2. Shipping Address</h2>
+            <div class="form-grid">
+              <div class="form-group form-group--full">
+                <label class="form-label" for="checkout-address">Street Address *</label>
+                <input class="form-input" type="text" id="checkout-address" name="address" autocomplete="street-address" placeholder="House/Apt number, street name" required>
+                <span class="form-error" data-error-for="checkout-address"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="checkout-city">City *</label>
+                <input class="form-input" type="text" id="checkout-city" name="city" autocomplete="address-level2" placeholder="Colombo" required>
+                <span class="form-error" data-error-for="checkout-city"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="checkout-postal">Postal Code *</label>
+                <input class="form-input" type="text" id="checkout-postal" name="postalCode" autocomplete="postal-code" placeholder="00700" required>
+                <span class="form-error" data-error-for="checkout-postal"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Delivery Method -->
+          <div class="checkout-section">
+            <h2 class="checkout-section__title">3. Delivery Method</h2>
+            <div class="radio-stack">
+              <label class="radio-card">
+                <div class="radio-card__left">
+                  <input type="radio" name="deliveryMethod" value="standard" checked>
+                  <div>
+                    <div class="radio-card__title">Standard Island-Wide Delivery</div>
+                    <div class="radio-card__desc">2–4 business days. Complimentary above Rs. 10,000.</div>
+                  </div>
+                </div>
+                <span class="body-sm" style="color:var(--color-text-primary);">Rs. 650 / Free</span>
+              </label>
+              <label class="radio-card">
+                <div class="radio-card__left">
+                  <input type="radio" name="deliveryMethod" value="express">
+                  <div>
+                    <div class="radio-card__title">Express Courier</div>
+                    <div class="radio-card__desc">Next business day across Colombo &amp; greater suburbs.</div>
+                  </div>
+                </div>
+                <span class="body-sm" style="color:var(--color-text-primary);">Rs. 1,450</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Payment Method (Demo Only) -->
+          <div class="checkout-section">
+            <h2 class="checkout-section__title">4. Payment Method (Demonstration)</h2>
+            <div class="radio-stack">
+              <label class="radio-card">
+                <div class="radio-card__left">
+                  <input type="radio" name="paymentMethod" value="cod" checked>
+                  <div>
+                    <div class="radio-card__title">Cash on Delivery</div>
+                    <div class="radio-card__desc">Pay in cash upon receipt of your parcel.</div>
+                  </div>
+                </div>
+              </label>
+
+              <label class="radio-card">
+                <div class="radio-card__left">
+                  <input type="radio" name="paymentMethod" value="card">
+                  <div>
+                    <div class="radio-card__title">Credit or Debit Card (Demo Gateway Preview)</div>
+                    <div class="radio-card__desc">Simulated tokenized card flow — no real card numbers are collected or stored.</div>
+                  </div>
+                </div>
+              </label>
+
+              <label class="radio-card">
+                <div class="radio-card__left">
+                  <input type="radio" name="paymentMethod" value="bank">
+                  <div>
+                    <div class="radio-card__title">Bank Transfer</div>
+                    <div class="radio-card__desc">Direct local transfer using your generated order reference.</div>
+                  </div>
+                </div>
+              </label>
+            </div>
+
+            <div class="payment-details-panel" id="payment-panel-card" style="display:none;">
+              <p class="caption" style="margin-bottom: var(--space-3);"><strong>Demo Mode:</strong> In production, this area mounts a PCI-compliant hosted payment gateway iframe (e.g. Stripe / PayHere). No real card inputs are stored here.</p>
+              <div class="form-group">
+                <label class="form-label" for="demo-card-name">Cardholder Display Name (Demo)</label>
+                <input class="form-input" type="text" id="demo-card-name" placeholder="Name as shown on card">
+                <span class="form-error" data-error-for="demo-card-name"></span>
+              </div>
+            </div>
+
+            <div class="payment-details-panel" id="payment-panel-bank" style="display:none;">
+              <p class="body-sm" style="color:var(--color-text-primary);"><strong>Demonstration Bank Details</strong></p>
+              <p class="caption" style="margin-top:4px;">Bank: Commercial Bank of Ceylon (Demo) &middot; Account Name: KÉVOR Apparel (Pvt) Ltd &middot; Reference: Your order ID generated upon confirmation.</p>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">Place Demonstration Order</button>
+        </form>
+
+        <aside class="summary-box" id="checkout-summary-mount"></aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="js/bundle.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+﻿/* ==========================================================================
+   KÉVOR — Redesigned Shop Catalogue (Sidebar Filters + Grid Density Controls)
+   ========================================================================== */
+
+.v2-shop-hero {
+  padding-top: var(--sp-12);
+  padding-bottom: var(--sp-8);
+  border-bottom: 1px solid var(--v2-stone);
+  margin-bottom: var(--sp-6);
+}
+
+.v2-shop-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding-block: var(--sp-4);
+  margin-bottom: var(--sp-6);
+  border-bottom: 1px solid var(--v2-stone-light);
+  flex-wrap: wrap;
+}
+
+.v2-shop-cats {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-5);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.v2-shop-cats::-webkit-scrollbar {
+  display: none;
+}
+
+.v2-cat-tab {
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--v2-grey);
+  padding-bottom: 4px;
+  border-bottom: 1.5px solid transparent;
+  white-space: nowrap;
+  transition: color var(--t-fast), border-color var(--t-fast);
+}
+
+.v2-cat-tab:hover,
+.v2-cat-tab.is-active {
+  color: var(--v2-charcoal);
+  border-bottom-color: var(--v2-olive);
+}
+
+.v2-shop-tools {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-left: auto;
+}
+
+.v2-tool-btn {
+  height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--v2-stone);
+  background: var(--v2-white);
+  font-size: var(--fs-2xs);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: border-color var(--t-fast);
+}
+
+.v2-tool-btn:hover {
+  border-color: var(--v2-charcoal);
+}
+
+/* Grid Density Switcher (2 / 3 / 4 columns) */
+.v2-density {
+  display: inline-flex;
+  border: 1px solid var(--v2-stone);
+  background: var(--v2-white);
+}
+
+.v2-density__btn {
+  width: 34px;
+  height: 34px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--v2-grey);
+  border-right: 1px solid var(--v2-stone-light);
+  transition: background-color var(--t-fast), color var(--t-fast);
+}
+
+.v2-density__btn:last-child {
+  border-right: none;
+}
+
+.v2-density__btn.is-active {
+  background-color: var(--v2-charcoal);
+  color: var(--v2-ivory);
+}
+
+/* Collapsible Desktop Filter Sidebar + Catalogue Main */
+.v2-shop-shell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: var(--sp-10);
+  align-items: start;
+}
+
+.v2-shop-shell.is-sidebar-collapsed {
+  grid-template-columns: 1fr;
+}
+
+.v2-shop-shell.is-sidebar-collapsed .v2-sidebar {
+  display: none;
+}
+
+.v2-sidebar {
+  position: sticky;
+  top: calc(var(--nav-h) + var(--sp-6));
+  max-height: calc(100vh - var(--nav-h) - 3rem);
+  overflow-y: auto;
+  padding-right: var(--sp-3);
+}
+
+.v2-sidebar__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: var(--sp-3);
+  border-bottom: 1px solid var(--v2-charcoal);
+  margin-bottom: var(--sp-2);
+}
+
+.v2-sort-select {
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--v2-stone);
+  background: var(--v2-white);
+  font-size: var(--fs-xs);
+  cursor: pointer;
+}

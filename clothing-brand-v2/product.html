@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — KÉVOR</title>
+  <meta name="description" content="Explore garment specifications, material provenance, variant stock, and editorial styling at KÉVOR.">
+  <link rel="icon" type="image/png" href="assets/icons/kevor-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages/product.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="product">
+  <div id="v2-header-mount"></div>
+
+  <main id="main" class="v2-enter">
+    <section class="wrap v2-pdp" id="v2-pdp-mount"></section>
+
+    <section class="band band--stone">
+      <div class="wrap">
+        <div class="band-head">
+          <div><span class="kicker">Styling Notes</span><h2 class="heading-section" style="margin-top:6px;">Complete the <em>Look</em></h2></div>
+          <a href="shop.html" class="band-head__link">Shop All &rarr;</a>
+        </div>
+        <div class="v2-grid" id="v2-pdp-complete"></div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="band-head">
+          <div><span class="kicker">Similar Studies</span><h2 class="heading-section" style="margin-top:6px;">Related <em>Pieces</em></h2></div>
+        </div>
+        <div class="v2-grid" id="v2-pdp-related"></div>
+      </div>
+    </section>
+
+    <section class="band band--stone" id="v2-pdp-recent-sec" style="display:none;">
+      <div class="wrap">
+        <div class="band-head">
+          <div><span class="kicker">Your Archive</span><h2 class="heading-section" style="margin-top:6px;">Recently <em>Viewed</em></h2></div>
+        </div>
+        <div class="v2-grid" id="v2-pdp-recent"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="v2-modal" id="v2-sg-modal" role="dialog" aria-modal="true" aria-label="Size Guide" aria-hidden="true">
+    <div class="v2-modal__box">
+      <button type="button" class="v2-modal__close" data-v2-close-modal aria-label="Close">&times;</button>
+      <span class="kicker">Measurements</span>
+      <h2 class="heading-section" style="margin-top:6px;">KÉVOR Size Reference</h2>
+      <div class="v2-table-wrap">
+        <table class="v2-table">
+          <thead><tr><th>Size</th><th>Bust (cm)</th><th>Waist (cm)</th><th>Hip (cm)</th></tr></thead>
+          <tbody>
+            <tr><td>XS</td><td>82 – 86</td><td>64 – 68</td><td>88 – 92</td></tr>
+            <tr><td>S</td><td>87 – 92</td><td>69 – 75</td><td>93 – 98</td></tr>
+            <tr><td>M</td><td>93 – 99</td><td>76 – 83</td><td>99 – 104</td></tr>
+            <tr><td>L</td><td>100 – 107</td><td>84 – 91</td><td>105 – 111</td></tr>
+            <tr><td>XL</td><td>108 – 115</td><td>92 – 99</td><td>112 – 118</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <a href="size-guide.html" class="band-head__link">View Full Size Guide &rarr;</a>
+    </div>
+  </div>
+
+  <div id="v2-footer-mount"></div>
+  <script src="js/bundle.js" defer></script>
+</body>
+</html>

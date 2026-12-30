@@ -1,0 +1,378 @@
+﻿/* ==========================================================================
+   KÉVOR — Homepage Styles (Inspired by Reference Image 2 & Editorial Fashion)
+   ========================================================================== */
+
+/* Hero Section — Split Editorial Layout */
+.hero {
+  background-color: var(--color-bg-surface);
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-12);
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hero__watermark {
+  position: absolute;
+  top: clamp(2.5rem, 6vw, 4.5rem);
+  left: 0;
+  right: 0;
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 9vw, 8.5rem);
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(23, 23, 23, 0.07);
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  position: relative;
+  z-index: 2;
+}
+
+.hero__media {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  max-height: 76vh;
+  width: 100%;
+  background-color: var(--color-bg-image);
+  overflow: hidden;
+}
+
+.hero__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-inline: clamp(0rem, 2vw, 2rem);
+}
+
+.hero__eyebrow {
+  margin-bottom: var(--space-5);
+}
+
+.hero__title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.6vw, 3.1rem);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  max-width: 16ch;
+  margin-bottom: var(--space-5);
+}
+
+.hero__desc {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-secondary);
+  max-width: 38ch;
+  margin-bottom: var(--space-8);
+}
+
+.hero__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.hero__statement {
+  margin-top: var(--space-10);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-border-subtle);
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2.2vw, 1.85rem);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+}
+
+/* Featured Collections Grid */
+.collections-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+
+.collection-card {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background-color: var(--color-bg-image);
+}
+
+.collection-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--duration-image) var(--ease-out);
+}
+
+.collection-card:hover img {
+  transform: scale(1.04);
+}
+
+.collection-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(23, 23, 23, 0.56) 0%, rgba(23, 23, 23, 0.08) 45%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: var(--space-6);
+  color: #FFFFFF;
+}
+
+.collection-card__eyebrow {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-widest);
+  opacity: 0.85;
+  margin-bottom: 4px;
+}
+
+.collection-card__title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 400;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Editorial Campaign — "Less, but Better." */
+.editorial-split {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.editorial-split__media {
+  aspect-ratio: 16 / 10;
+  background-color: var(--color-bg-image);
+  overflow: hidden;
+}
+
+.editorial-split__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.editorial-split__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-5);
+}
+
+.editorial-split__title {
+  font-family: var(--font-editorial);
+  font-size: clamp(2.1rem, 3.8vw, 3.25rem);
+  line-height: 1.1;
+}
+
+/* Shop The Look */
+.look-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: start;
+}
+
+.look-hero {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  background-color: var(--color-bg-image);
+  overflow: hidden;
+}
+
+.look-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.look-items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.look-item {
+  display: grid;
+  grid-template-columns: 96px 1fr auto;
+  gap: var(--space-5);
+  align-items: center;
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.look-item__img {
+  aspect-ratio: 4 / 5;
+  background-color: var(--color-bg-image);
+  overflow: hidden;
+}
+
+.look-item__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Brand Philosophy Band */
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-8);
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-10);
+}
+
+.philosophy-card__num {
+  font-family: var(--font-editorial);
+  font-size: var(--text-xl);
+  color: var(--color-accent-dark);
+  margin-bottom: var(--space-3);
+}
+
+.philosophy-card__title {
+  font-size: var(--text-md);
+  font-weight: 500;
+  margin-bottom: var(--space-2);
+}
+
+/* Instagram-Inspired Gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--space-3);
+}
+
+.gallery-tile {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: var(--color-bg-image);
+  display: block;
+}
+
+.gallery-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--duration-image) var(--ease-out);
+}
+
+.gallery-tile:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-tile__caption {
+  position: absolute;
+  inset: 0;
+  background: rgba(23, 23, 23, 0.35);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  opacity: 0;
+  transition: opacity var(--duration-base);
+}
+
+.gallery-tile:hover .gallery-tile__caption {
+  opacity: 1;
+}
+
+/* Newsletter Band */
+.newsletter-band {
+  text-align: center;
+  max-width: 540px;
+  margin-inline: auto;
+}
+
+.newsletter-band__form {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.newsletter-band__input {
+  flex: 1;
+  background: var(--color-bg-white);
+  border: 1px solid var(--color-border);
+  padding: 13px 16px;
+  font-size: var(--text-sm);
+}
+
+.newsletter-band__input:focus {
+  outline: none;
+  border-color: var(--color-text-primary);
+}
+
+@media (max-width: 1024px) {
+  .hero__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+  .hero__media {
+    max-height: 62vh;
+  }
+  .collections-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .editorial-split,
+  .look-grid {
+    grid-template-columns: 1fr;
+  }
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .collections-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
+  }
+  .philosophy-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+  .look-item {
+    grid-template-columns: 72px 1fr;
+  }
+  .look-item__cta {
+    grid-column: 1 / -1;
+  }
+  .newsletter-band__form {
+    flex-direction: column;
+  }
+}

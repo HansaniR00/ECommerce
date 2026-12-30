@@ -1,0 +1,74 @@
+﻿/* ==========================================================================
+   KÉVOR (V2) — Independent Editorial Design System Tokens
+   Warm Ivory · Charcoal Ink · Warm Stone · Muted Architectural Olive
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --v2-ivory: #F7F5F0;
+  --v2-ivory-soft: #EFECE5;
+  --v2-stone: #D8D2C8;
+  --v2-stone-light: #E6E1D9;
+  --v2-charcoal: #1C1C1C;
+  --v2-charcoal-soft: #363532;
+  --v2-olive: #72765B;
+  --v2-olive-dark: #585C45;
+  --v2-olive-tint: #EAECE4;
+  --v2-grey: #6F6D68;
+  --v2-grey-soft: #A5A5A5;
+  --v2-white: #FFFFFF;
+  --v2-img-bg: #E9E5DD;
+
+  /* Semantic Colours */
+  --v2-success: #4F6347;
+  --v2-error: #9E3B33;
+  --v2-warning: #8E6E3B;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Scale */
+  --fs-2xs: 0.6875rem;   /* 11px */
+  --fs-xs: 0.75rem;      /* 12px */
+  --fs-sm: 0.8125rem;    /* 13px */
+  --fs-base: 0.875rem;   /* 14px */
+  --fs-md: 1rem;         /* 16px */
+  --fs-lg: 1.25rem;      /* 20px */
+  --fs-xl: 1.75rem;      /* 28px */
+  --fs-2xl: clamp(2rem, 3.6vw, 3rem);
+  --fs-display: clamp(2.8rem, 6.2vw, 5.5rem);
+
+  /* Spacing */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.25rem;
+  --sp-6: 1.5rem;
+  --sp-8: 2rem;
+  --sp-10: 2.5rem;
+  --sp-12: 3rem;
+  --sp-16: 4rem;
+  --sp-20: 5rem;
+  --sp-24: 6rem;
+
+  /* Layout */
+  --max-w: 1480px;
+  --narrow-w: 940px;
+  --gutter: clamp(1rem, 3.2vw, 3rem);
+  --nav-h: 74px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.19, 1, 0.22, 1);
+  --t-fast: 180ms;
+  --t-base: 320ms;
+  --t-slow: 620ms;
+
+  /* Z-Layers */
+  --z-header: 100;
+  --z-backdrop: 200;
+  --z-drawer: 260;
+  --z-modal: 320;
+  --z-toast: 400;
+}

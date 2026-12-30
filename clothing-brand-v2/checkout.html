@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — KÉVOR</title>
+  <meta name="description" content="Complete your KÉVOR demonstration checkout.">
+  <link rel="icon" type="image/png" href="assets/icons/kevor-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/reset.css"><link rel="stylesheet" href="css/typography.css"><link rel="stylesheet" href="css/layout.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/pages/commerce.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="checkout">
+  <div id="v2-header-mount"></div>
+  <main id="main" class="wrap v2-enter" style="padding-bottom:var(--sp-20);">
+    <div id="v2-checkout-shell">
+      <header class="v2-page-head"><span class="kicker">Atelier Dispatch</span><h1 class="heading-editorial" style="margin-top:8px;">Check<em>out</em></h1></header>
+      <div class="v2-notice" style="margin-bottom:var(--sp-8);"><strong>Static Demonstration Checkout:</strong> Client-side validation &amp; simulation only. Do not enter real payment credentials.</div>
+
+      <div class="v2-split-commerce">
+        <form id="v2-checkout-form" novalidate style="display:flex; flex-direction:column; gap:var(--sp-8);">
+          <section>
+            <h2 class="heading-section" style="font-size:1.5rem; margin-bottom:var(--sp-4);">01 &middot; Contact &amp; Shipping</h2>
+            <div class="v2-form-grid">
+              <div class="v2-field is-full"><label class="v2-label" for="v2-name">Full Name *</label><input class="v2-input" id="v2-name" required><span class="v2-error" data-err="v2-name"></span></div>
+              <div class="v2-field"><label class="v2-label" for="v2-email">Email *</label><input class="v2-input" id="v2-email" type="email" required><span class="v2-error" data-err="v2-email"></span></div>
+              <div class="v2-field"><label class="v2-label" for="v2-phone">Phone *</label><input class="v2-input" id="v2-phone" type="tel" required><span class="v2-error" data-err="v2-phone"></span></div>
+              <div class="v2-field is-full"><label class="v2-label" for="v2-addr">Street Address *</label><input class="v2-input" id="v2-addr" required><span class="v2-error" data-err="v2-addr"></span></div>
+              <div class="v2-field"><label class="v2-label" for="v2-city">City *</label><input class="v2-input" id="v2-city" required><span class="v2-error" data-err="v2-city"></span></div>
+              <div class="v2-field"><label class="v2-label" for="v2-post">Postal Code *</label><input class="v2-input" id="v2-post" required><span class="v2-error" data-err="v2-post"></span></div>
+            </div>
+          </section>
+
+          <section>
+            <h2 class="heading-section" style="font-size:1.5rem; margin-bottom:var(--sp-4);">02 &middot; Delivery</h2>
+            <div style="display:flex; flex-direction:column; gap:10px;">
+              <label class="v2-radio-box"><span><input type="radio" name="delivery" value="standard" checked> <strong>Standard Courier</strong> (2–4 business days)</span><span>LKR 650 / Free &ge; 12k</span></label>
+              <label class="v2-radio-box"><span><input type="radio" name="delivery" value="express"> <strong>Express Next-Day</strong> (Colombo &amp; suburbs)</span><span>LKR 1,450</span></label>
+            </div>
+          </section>
+
+          <section>
+            <h2 class="heading-section" style="font-size:1.5rem; margin-bottom:var(--sp-4);">03 &middot; Payment (Demonstration)</h2>
+            <div style="display:flex; flex-direction:column; gap:10px;">
+              <label class="v2-radio-box"><span><input type="radio" name="payment" value="cod" checked> <strong>Cash on Delivery</strong></span></label>
+              <label class="v2-radio-box"><span><input type="radio" name="payment" value="card"> <strong>Card Payment (Demo Simulation)</strong></span></label>
+              <label class="v2-radio-box"><span><input type="radio" name="payment" value="bank"> <strong>Bank Transfer</strong></span></label>
+            </div>
+            <div id="v2-pay-card-note" class="v2-notice" style="display:none; margin-top:12px;">In production, a hosted PCI-compliant card widget mounts here. No card data is collected in this static demo.</div>
+            <div id="v2-pay-bank-note" class="v2-notice" style="display:none; margin-top:12px;">Demo Transfer Details: KÉVOR Atelier (Pvt) Ltd &middot; Quote your order reference generated upon confirmation.</div>
+          </section>
+
+          <button type="submit" class="v2-btn v2-btn--solid v2-btn--full">Place Demonstration Order</button>
+        </form>
+
+        <aside class="v2-summary-panel" id="v2-checkout-summary"></aside>
+      </div>
+    </div>
+  </main>
+  <div id="v2-footer-mount"></div>
+  <script src="js/bundle.js" defer></script>
+</body>
+</html>

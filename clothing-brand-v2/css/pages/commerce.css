@@ -1,0 +1,104 @@
+﻿/* ==========================================================================
+   KÉVOR — Cart, Checkout, Account, Editorial & Info Pages
+   ========================================================================== */
+
+.v2-page-head {
+  padding-top: var(--sp-12);
+  padding-bottom: var(--sp-8);
+  border-bottom: 1px solid var(--v2-stone);
+  margin-bottom: var(--sp-10);
+}
+
+.v2-split-commerce {
+  display: grid;
+  grid-template-columns: 1.4fr 0.85fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.v2-summary-panel {
+  background-color: var(--v2-white);
+  border: 1px solid var(--v2-stone);
+  padding: var(--sp-6);
+  position: sticky;
+  top: calc(var(--nav-h) + var(--sp-6));
+}
+
+.v2-radio-box {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding: var(--sp-4);
+  background-color: var(--v2-white);
+  border: 1px solid var(--v2-stone);
+  cursor: pointer;
+}
+
+.v2-radio-box:has(input:checked) {
+  border-color: var(--v2-olive);
+  background-color: var(--v2-olive-tint);
+}
+
+.v2-auth-wrap {
+  max-width: 460px;
+  margin: var(--sp-12) auto;
+  background-color: var(--v2-white);
+  border: 1px solid var(--v2-stone);
+  padding: clamp(1.75rem, 4vw, 3rem);
+}
+
+.v2-account-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: var(--sp-10);
+  align-items: start;
+}
+
+.v2-account-tabs {
+  border-top: 1px solid var(--v2-stone);
+  display: flex;
+  flex-direction: column;
+}
+
+.v2-account-tab {
+  text-align: left;
+  padding: 14px 8px;
+  border-bottom: 1px solid var(--v2-stone);
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--v2-grey);
+}
+
+.v2-account-tab.is-active {
+  color: var(--v2-charcoal);
+  font-weight: 600;
+  border-left: 3px solid var(--v2-olive);
+  padding-left: 14px;
+}
+
+.v2-prose {
+  max-width: 68ch;
+  margin-inline: auto;
+  font-size: var(--fs-md);
+  line-height: 1.8;
+  color: var(--v2-grey);
+}
+
+.v2-prose h2 {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  color: var(--v2-charcoal);
+  margin-top: var(--sp-10);
+  margin-bottom: var(--sp-4);
+}
+
+.v2-prose p {
+  margin-bottom: var(--sp-5);
+}
+
+.v2-prose ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin-bottom: var(--sp-5);
+}

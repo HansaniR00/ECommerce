@@ -1,0 +1,563 @@
+﻿/* ==========================================================================
+   KÉVOR — Layout Grid, Transparent-to-Solid Header, Overlays & Footer
+   ========================================================================== */
+
+.wrap {
+  width: 100%;
+  max-width: var(--max-w);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.wrap--narrow {
+  max-width: var(--narrow-w);
+}
+
+.band {
+  padding-block: clamp(3.75rem, 6.5vw, 6.5rem);
+}
+
+.band--stone {
+  background-color: var(--v2-ivory-soft);
+  border-top: 1px solid var(--v2-stone-light);
+  border-bottom: 1px solid var(--v2-stone-light);
+}
+
+.band--dark {
+  background-color: var(--v2-charcoal);
+  color: var(--v2-ivory);
+}
+
+.band--dark h2,
+.band--dark h3,
+.band--dark .heading-editorial {
+  color: var(--v2-ivory);
+}
+
+.band-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--sp-6);
+  margin-bottom: var(--sp-10);
+  padding-bottom: var(--sp-4);
+  border-bottom: 1px solid var(--v2-stone);
+}
+
+.band-head__link {
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--v2-charcoal);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  transition: color var(--t-fast), gap var(--t-fast);
+}
+
+.band-head__link:hover {
+  color: var(--v2-olive);
+  gap: 12px;
+}
+
+/* ==========================================================================
+   Header — Transparent over Hero, Solid Architectural Bar on Scroll
+   ========================================================================== */
+.v2-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  height: var(--nav-h);
+  background-color: rgba(247, 245, 240, 0.96);
+  border-bottom: 1px solid var(--v2-stone);
+  color: var(--v2-charcoal);
+  transition: background-color var(--t-base) var(--ease-editorial),
+              border-color var(--t-base) var(--ease-editorial),
+              color var(--t-base) var(--ease-editorial);
+}
+
+/* On Homepage hero, header sits transparent directly over full-bleed campaign */
+body.has-transparent-hero .v2-header {
+  position: fixed;
+  left: 0;
+  right: 0;
+  background-color: transparent;
+  border-bottom-color: rgba(255, 255, 255, 0.18);
+  color: var(--v2-white);
+}
+
+body.has-transparent-hero .v2-header.is-scrolled,
+body.has-transparent-hero .v2-header:hover {
+  background-color: rgba(247, 245, 240, 0.97);
+  border-bottom-color: var(--v2-stone);
+  color: var(--v2-charcoal);
+}
+
+.v2-header__inner {
+  height: 100%;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--sp-8);
+}
+
+/* Brand Mark Left — Dual Dark/Light KÉVOR Swan-K Logo Lockup */
+.v2-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1;
+}
+
+.v2-brand__mark {
+  height: 30px;
+  width: auto;
+  object-fit: contain;
+}
+
+.v2-brand__word {
+  height: 16px;
+  width: auto;
+  object-fit: contain;
+}
+
+.v2-brand__light {
+  display: none;
+}
+
+.v2-brand__dark {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+body.has-transparent-hero .v2-header:not(.is-scrolled):not(:hover) .v2-brand__dark {
+  display: none;
+}
+
+body.has-transparent-hero .v2-header:not(.is-scrolled):not(:hover) .v2-brand__light {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.v2-footer__logo {
+  height: 58px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Center Navigation Links */
+.v2-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1.25rem, 2.2vw, 2.25rem);
+}
+
+.v2-nav__link {
+  position: relative;
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  padding-block: 6px;
+  white-space: nowrap;
+  transition: opacity var(--t-fast);
+}
+
+.v2-nav__link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.5px;
+  background-color: var(--v2-olive);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform var(--t-base) var(--ease-editorial);
+}
+
+.v2-nav__link:hover::after,
+.v2-nav__link.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Right Utilities */
+.v2-utils {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+}
+
+.v2-util-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  font-size: var(--fs-xs);
+  letter-spacing: 0.08em;
+  flex-shrink: 0;
+  transition: opacity var(--t-fast);
+}
+
+.v2-util-btn svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+.v2-util-btn:hover {
+  opacity: 0.65;
+}
+
+.v2-count-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding-inline: 5px;
+  background-color: var(--v2-olive);
+  color: var(--v2-white);
+  font-size: 10px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.v2-count-pill[data-count="0"] {
+  opacity: 0.4;
+}
+
+.v2-menu-toggle {
+  display: none;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   Backdrop, Drawers & Search Overlay
+   ========================================================================== */
+.v2-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(28, 28, 28, 0.42);
+  z-index: var(--z-backdrop);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--t-base) var(--ease-editorial), visibility var(--t-base);
+}
+
+.v2-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.v2-drawer {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: min(440px, 100%);
+  background-color: var(--v2-ivory);
+  z-index: var(--z-drawer);
+  display: flex;
+  flex-direction: column;
+  transition: transform 340ms var(--ease-editorial);
+}
+
+.v2-drawer--right {
+  right: 0;
+  transform: translateX(100%);
+  border-left: 1px solid var(--v2-stone);
+}
+
+.v2-drawer--left {
+  left: 0;
+  width: min(380px, 100%);
+  transform: translateX(-100%);
+  border-right: 1px solid var(--v2-stone);
+}
+
+.v2-drawer.is-open {
+  transform: translateX(0);
+}
+
+.v2-drawer__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sp-5) var(--sp-6);
+  border-bottom: 1px solid var(--v2-stone);
+}
+
+.v2-drawer__title {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 400;
+}
+
+.v2-drawer__close {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.v2-drawer__body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: var(--sp-6);
+}
+
+.v2-drawer__foot {
+  border-top: 1px solid var(--v2-stone);
+  padding: var(--sp-5) var(--sp-6);
+  background-color: var(--v2-ivory);
+}
+
+/* Search Overlay */
+.v2-search {
+  position: fixed;
+  inset: 0;
+  background-color: var(--v2-ivory);
+  z-index: var(--z-modal);
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-14px);
+  transition: opacity var(--t-base), transform var(--t-base) var(--ease-editorial), visibility var(--t-base);
+}
+
+.v2-search.is-open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.v2-search__top {
+  border-bottom: 1px solid var(--v2-stone);
+  padding-block: var(--sp-6);
+}
+
+.v2-search__bar {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+}
+
+.v2-search__input {
+  flex: 1;
+  font-family: var(--font-serif);
+  font-size: clamp(1.4rem, 2.8vw, 2.2rem);
+  color: var(--v2-charcoal);
+}
+
+.v2-search__input::placeholder {
+  color: var(--v2-grey-soft);
+  font-style: italic;
+}
+
+.v2-search__input:focus {
+  outline: none;
+}
+
+.v2-search__body {
+  flex: 1;
+  overflow-y: auto;
+  padding-block: var(--sp-8);
+}
+
+.v2-search__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--sp-6);
+  margin-top: var(--sp-6);
+}
+
+.v2-search__meta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-8);
+}
+
+.v2-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: var(--sp-3);
+}
+
+.v2-tag {
+  padding: 6px 14px;
+  border: 1px solid var(--v2-stone);
+  font-size: var(--fs-xs);
+  background: var(--v2-white);
+  transition: border-color var(--t-fast), background-color var(--t-fast), color var(--t-fast);
+}
+
+.v2-tag:hover {
+  border-color: var(--v2-charcoal);
+  background: var(--v2-charcoal);
+  color: var(--v2-white);
+}
+
+/* ==========================================================================
+   Editorial Dark Charcoal Footer (Distinct from V1's Light Footer)
+   ========================================================================== */
+.v2-footer {
+  background-color: var(--v2-charcoal);
+  color: #D8D2C8;
+  padding-top: var(--sp-20);
+  padding-bottom: var(--sp-8);
+  margin-top: auto;
+}
+
+.v2-footer__top {
+  display: grid;
+  grid-template-columns: 1.5fr repeat(3, 1fr) 1.4fr;
+  gap: var(--sp-10);
+  padding-bottom: var(--sp-12);
+  border-bottom: 1px solid rgba(216, 210, 200, 0.16);
+}
+
+.v2-footer__brand {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  letter-spacing: 0.22em;
+  color: var(--v2-ivory);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.v2-footer__desc {
+  margin-top: var(--sp-4);
+  font-size: var(--fs-sm);
+  color: #A5A19A;
+  max-width: 30ch;
+  line-height: 1.7;
+}
+
+.v2-footer__head {
+  font-size: var(--fs-2xs);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--v2-ivory);
+  margin-bottom: var(--sp-5);
+}
+
+.v2-footer__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.v2-footer__link {
+  font-size: var(--fs-sm);
+  color: #B4AFA6;
+  transition: color var(--t-fast);
+}
+
+.v2-footer__link:hover {
+  color: var(--v2-ivory);
+}
+
+.v2-footer__form {
+  display: flex;
+  border-bottom: 1px solid rgba(247, 245, 240, 0.45);
+  margin-top: var(--sp-4);
+  padding-bottom: var(--sp-2);
+}
+
+.v2-footer__input {
+  flex: 1;
+  font-size: var(--fs-sm);
+  color: var(--v2-ivory);
+}
+
+.v2-footer__input::placeholder {
+  color: #8A867E;
+}
+
+.v2-footer__input:focus {
+  outline: none;
+}
+
+.v2-footer__submit {
+  font-size: var(--fs-2xs);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--v2-ivory);
+}
+
+.v2-footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  padding-top: var(--sp-6);
+  font-size: var(--fs-xs);
+  color: #8A867E;
+}
+
+.v2-payments {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.v2-pay-tag {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border: 1px solid rgba(216, 210, 200, 0.22);
+  color: #B4AFA6;
+}
+
+/* Toast Notifications */
+.v2-toasts {
+  position: fixed;
+  bottom: var(--sp-6);
+  right: var(--sp-6);
+  z-index: var(--z-toast);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  max-width: min(360px, calc(100vw - 2rem));
+}
+
+.v2-toast {
+  background-color: var(--v2-charcoal);
+  color: var(--v2-ivory);
+  padding: 14px 18px;
+  font-size: var(--fs-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  border-left: 3px solid var(--v2-olive);
+  animation: v2ToastIn 260ms var(--ease-editorial) forwards;
+}
+
+.v2-toast--error {
+  border-left-color: var(--v2-error);
+}
+
+.v2-toast__act {
+  font-size: var(--fs-2xs);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  text-decoration: underline;
+  white-space: nowrap;
+}

@@ -1,0 +1,223 @@
+﻿/* ==========================================================================
+   KÉVOR — Responsive Design System (1920px down to 320px)
+   ========================================================================== */
+
+/* Large Desktop (1600px+) — Optional 5-column option on wide shop views */
+@media (min-width: 1640px) {
+  .product-grid--shop {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+/* Laptop / Medium Desktop (<= 1180px) */
+@media (max-width: 1180px) {
+  .footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-8);
+  }
+
+  .search-results-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Tablet (<= 1024px) */
+@media (max-width: 1024px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-right {
+    gap: var(--space-4);
+  }
+
+  .product-grid,
+  .product-grid--shop {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--space-5);
+    row-gap: var(--space-8);
+  }
+
+  .mega-menu {
+    display: none !important;
+  }
+
+  .search-overlay__meta {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Mobile & Small Tablet (<= 768px) */
+@media (max-width: 768px) {
+  :root {
+    --header-height: 60px;
+  }
+
+  .announcement-bar {
+    font-size: 11px;
+    padding-inline: var(--space-8);
+  }
+
+  .announcement-bar__divider,
+  .announcement-bar__secondary {
+    display: none;
+  }
+
+  .nav-right {
+    gap: var(--space-3);
+  }
+
+  .nav-action__label {
+    display: none;
+  }
+
+  .nav-action--text-hide-mobile {
+    display: none;
+  }
+
+  .nav-action--mobile-icon {
+    position: relative;
+    width: 34px;
+    height: 34px;
+    justify-content: center;
+  }
+
+  .nav-mobile-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 1px;
+    right: 0;
+    min-width: 15px;
+    height: 15px;
+    padding-inline: 3px;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-btn-primary);
+    color: var(--color-btn-text);
+    font-size: 9px;
+    font-weight: 600;
+  }
+
+  .nav-mobile-badge[data-count="0"] {
+    display: none;
+  }
+
+  .product-grid,
+  .product-grid--shop {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-4);
+    row-gap: var(--space-7);
+  }
+
+  /* On touch devices, hide hover quick-add overlay so taps navigate cleanly,
+     while keeping swatch dots touch-friendly */
+  .product-card__quickadd {
+    display: none;
+  }
+
+  .swatch-dot {
+    width: 14px;
+    height: 14px;
+  }
+
+  .product-card__swatches {
+    gap: 10px;
+  }
+
+  .shop-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-4);
+    padding-block: var(--space-4);
+  }
+
+  .shop-tabs {
+    gap: var(--space-5);
+    padding-bottom: 2px;
+  }
+
+  .shop-controls {
+    width: 100%;
+    margin-left: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .toolbar-pill {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Fullscreen Filter & Cart Drawers on mobile */
+  .drawer {
+    width: 100%;
+  }
+
+  .results-meta .caption {
+    display: none;
+  }
+
+  .shop-tabs {
+    padding-right: var(--space-4);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-8);
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-newsletter {
+    grid-column: 1 / -1;
+  }
+
+  .search-overlay__meta {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+
+  .search-results-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .toast-container {
+    left: var(--space-4);
+    right: var(--space-4);
+    bottom: var(--space-4);
+    max-width: none;
+  }
+}
+
+/* Small Mobile (<= 430px & 320px) */
+@media (max-width: 430px) {
+  .nav-brand__wordmark {
+    font-size: 1.02rem;
+  }
+
+  .product-grid,
+  .product-grid--shop {
+    column-gap: var(--space-3);
+    row-gap: var(--space-6);
+  }
+
+  .product-card__title {
+    font-size: 0.78rem;
+  }
+
+  .product-card__price-row {
+    font-size: 0.78rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

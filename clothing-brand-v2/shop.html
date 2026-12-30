@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All Women — KÉVOR</title>
+  <meta name="description" content="Explore KÉVOR's complete ladies' collection: Bloom Linen Co-Ord Sets, Basque-Waist Striped Midi Dresses, Resort Tailoring, and Accessories.">
+  <link rel="icon" type="image/png" href="assets/icons/kevor-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/reset.css"><link rel="stylesheet" href="css/typography.css"><link rel="stylesheet" href="css/layout.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/pages/shop.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="shop" data-nav="shop">
+  <div id="v2-header-mount"></div>
+
+  <main id="main" class="v2-enter">
+    <section class="wrap" style="padding-bottom:var(--sp-20);">
+      <header class="v2-shop-hero">
+        <span class="kicker">Women&rsquo;s Ready-to-Wear</span>
+        <h1 class="heading-editorial" style="margin-top:8px;">All <em>Silhouettes</em></h1>
+      </header>
+
+      <div class="v2-shop-bar">
+        <div class="v2-shop-cats" role="tablist">
+          <button type="button" class="v2-cat-tab is-active" data-v2-tab="all">All</button>
+          <button type="button" class="v2-cat-tab" data-v2-tab="Dresses">Dresses</button>
+          <button type="button" class="v2-cat-tab" data-v2-tab="Co-Ord Sets">Co-Ord Sets</button>
+          <button type="button" class="v2-cat-tab" data-v2-tab="Tops">Tops</button>
+        </div>
+
+        <div class="v2-shop-tools">
+          <span class="meta-sm" id="v2-shop-count">6 Pieces</span>
+          <button type="button" class="v2-tool-btn" id="v2-filter-toggle">
+            <span>Filters</span>
+            <span class="v2-count-pill" id="v2-filter-badge" style="display:none;">0</span>
+          </button>
+          <div class="v2-density" role="group" aria-label="Grid columns">
+            <button type="button" class="v2-density__btn" data-density="2" aria-label="2 columns">II</button>
+            <button type="button" class="v2-density__btn is-active" data-density="3" aria-label="3 columns">III</button>
+            <button type="button" class="v2-density__btn" data-density="4" aria-label="4 columns">IV</button>
+          </div>
+          <label for="v2-sort-select" class="sr-only">Sort products</label>
+          <select id="v2-sort-select" class="v2-sort-select">
+            <option value="recommended">Sort: Curated</option>
+            <option value="newest">Newest Arrivals</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="bestselling">Best Selling</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="v2-chips" id="v2-active-chips"></div>
+
+      <div class="v2-shop-shell" id="v2-shop-shell">
+        <aside class="v2-sidebar" aria-label="Product filters">
+          <div class="v2-sidebar__head">
+            <span class="kicker">Refine Selection</span>
+            <button type="button" class="meta-sm" data-v2-reset style="text-decoration:underline;">Reset</button>
+          </div>
+          <div id="v2-sidebar-body"></div>
+        </aside>
+        <div>
+          <div class="v2-grid" id="v2-shop-grid" data-cols="3" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="v2-drawer v2-drawer--right" id="v2-mobile-filter-drawer" role="dialog" aria-modal="true" aria-label="Filter products" aria-hidden="true">
+    <div class="v2-drawer__head">
+      <h2 class="v2-drawer__title">Refine Selection</h2>
+      <button type="button" class="v2-drawer__close" id="v2-mobile-filter-close" aria-label="Close filters">&times;</button>
+    </div>
+    <div class="v2-drawer__body" id="v2-mobile-filter-body"></div>
+    <div class="v2-drawer__foot" style="display:grid; grid-template-columns:1fr 1.4fr; gap:10px;">
+      <button type="button" class="v2-btn v2-btn--outline v2-btn--sm" data-v2-reset>Reset</button>
+      <button type="button" class="v2-btn v2-btn--solid v2-btn--sm" id="v2-mobile-filter-apply">Apply</button>
+    </div>
+  </aside>
+
+  <div id="v2-footer-mount"></div>
+  <script src="js/bundle.js" defer></script>
+</body>
+</html>

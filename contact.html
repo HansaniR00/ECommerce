@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — KÉVOR</title>
+  <meta name="description" content="Reach KÉVOR Client Concierge for sizing advice, order support, studio appointments, or press enquiries.">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages/checkout.css">
+  <link rel="stylesheet" href="css/pages/editorial.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="contact">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content" class="page-enter">
+    <section class="container" style="padding-bottom: var(--space-20);">
+      <header class="page-header">
+        <p class="eyebrow">Client Concierge</p>
+        <h1 class="heading-xl" style="margin-top: 6px;">Contact Us</h1>
+        <p class="page-header__subtitle">We are happy to assist with fit recommendations, order enquiries, and private studio appointments.</p>
+      </header>
+
+      <div class="contact-grid">
+        <div style="display:flex; flex-direction:column; gap:var(--space-6);">
+          <div>
+            <p class="eyebrow">Colombo Flagship &amp; Atelier</p>
+            <p class="body-sm" style="color:var(--color-text-primary); margin-top:6px;">42 Horton Place, Colombo 07, Sri Lanka</p>
+            <p class="caption" style="margin-top:4px;">Monday – Saturday, 10:00 AM – 7:00 PM</p>
+          </div>
+          <div>
+            <p class="eyebrow">Direct Concierge</p>
+            <p class="body-sm" style="color:var(--color-text-primary); margin-top:6px;">concierge@kevor.example</p>
+            <p class="body-sm" style="color:var(--color-text-primary); margin-top:2px;">+94 11 234 5678</p>
+          </div>
+          <div>
+            <p class="eyebrow">Press &amp; Collaborations</p>
+            <p class="body-sm" style="color:var(--color-text-primary); margin-top:6px;">press@kevor.example</p>
+          </div>
+        </div>
+
+        <form id="contact-form" class="info-card" style="display:flex; flex-direction:column; gap:var(--space-4);" novalidate>
+          <h2 class="heading-md">Send a Message</h2>
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="contact-name">Your Name *</label>
+              <input class="form-input" id="contact-name" type="text" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-email">Email Address *</label>
+              <input class="form-input" id="contact-email" type="email" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contact-subject">Topic</label>
+            <select class="form-select" id="contact-subject">
+              <option>Order &amp; Delivery Enquiry</option>
+              <option>Sizing &amp; Fit Advice</option>
+              <option>Returns &amp; Exchanges</option>
+              <option>Private Studio Appointment</option>
+              <option>General Enquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contact-message">Message *</label>
+            <textarea class="form-textarea" id="contact-message" rows="5" placeholder="How may we help?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary" style="width:fit-content;">Send Enquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="js/bundle.js" defer></script>
+</body>
+</html>

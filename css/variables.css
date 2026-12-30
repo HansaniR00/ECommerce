@@ -1,0 +1,116 @@
+﻿/* ==========================================================================
+   KÉVOR — Design System Tokens & Custom Properties
+   Inspired by Scandinavian Quiet Luxury & Minimalist Editorial Fashion
+   ========================================================================== */
+
+:root {
+  /* Core Neutral Palette */
+  --color-bg-primary: #F5F5F2;
+  --color-bg-secondary: #EAEAE6;
+  --color-bg-surface: #FAFAF8;
+  --color-bg-white: #FFFFFF;
+  --color-bg-image: #ECECE8;
+
+  /* Text Hierarchy */
+  --color-text-primary: #171717;
+  --color-text-secondary: #777777;
+  --color-text-muted: #999994;
+  --color-text-inverse: #FFFFFF;
+
+  /* Borders & Hairlines */
+  --color-border: #DDDDD8;
+  --color-border-subtle: #E6E6E1;
+  --color-border-dark: #171717;
+
+  /* Interactive & Brand Accents */
+  --color-btn-primary: #171717;
+  --color-btn-primary-hover: #2E2E2C;
+  --color-btn-text: #FFFFFF;
+  --color-accent: #A89B8C;
+  --color-accent-dark: #8A7D6E;
+  --color-success: #426B50;
+  --color-success-bg: #EDF3EF;
+  --color-error: #9B3A3A;
+  --color-error-bg: #F9EFEF;
+  --color-warning: #8C6D3F;
+
+  /* Typography Families */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Manrope', 'Inter', sans-serif;
+  --font-editorial: 'Playfair Display', Georgia, 'Times New Roman', serif;
+
+  /* Type Scale */
+  --text-2xs: 0.6875rem;  /* 11px */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.8125rem;   /* 13px */
+  --text-base: 0.875rem;  /* 14px */
+  --text-md: 1rem;        /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.375rem;    /* 22px */
+  --text-2xl: 1.75rem;    /* 28px */
+  --text-3xl: 2.25rem;    /* 36px */
+  --text-4xl: 3rem;       /* 48px */
+  --text-hero: clamp(2rem, 3.8vw, 3.25rem);
+
+  /* Line Heights */
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.7;
+
+  /* Letter Spacing */
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+  --tracking-wider: 0.08em;
+  --tracking-widest: 0.14em;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+
+  /* Layout Containers */
+  --container-max: 1440px;
+  --container-narrow: 960px;
+  --container-padding: clamp(1rem, 3vw, 2.5rem);
+  --header-height: 68px;
+  --announcement-height: 36px;
+
+  /* Radii (Minimalist — sharp or subtle) */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-pill: 9999px;
+
+  /* Z-Index Layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-header: 100;
+  --z-backdrop: 200;
+  --z-drawer: 250;
+  --z-modal: 300;
+  --z-toast: 400;
+
+  /* Transitions & Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+  --duration-slow: 480ms;
+  --duration-image: 650ms;
+
+  /* Subtle Overlay Shadow (only for elevated drawers/dropdowns) */
+  --shadow-subtle: 0 4px 20px rgba(23, 23, 23, 0.06);
+  --shadow-drawer: -8px 0 32px rgba(23, 23, 23, 0.08);
+  --shadow-drawer-left: 8px 0 32px rgba(23, 23, 23, 0.08);
+}

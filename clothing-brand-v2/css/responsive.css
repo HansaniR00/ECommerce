@@ -1,0 +1,197 @@
+﻿/* ==========================================================================
+   KÉVOR — Mobile-First & Multi-Breakpoint Responsive System (320px to 1920px+)
+   ========================================================================== */
+
+@media (max-width: 1180px) {
+  .v2-footer__top {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .v2-pdp__grid {
+    grid-template-columns: 1fr 0.9fr;
+  }
+  .v2-pdp__rail {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .v2-nav {
+    display: none;
+  }
+  .v2-menu-toggle {
+    display: inline-flex;
+  }
+  .v2-header__inner {
+    grid-template-columns: auto 1fr auto;
+  }
+  .v2-brand {
+    justify-self: center;
+  }
+
+  .v2-hero__content {
+    grid-template-columns: 1fr;
+    gap: var(--sp-6);
+  }
+  .v2-hero__aside {
+    padding-left: 0;
+    border-left: none;
+    padding-top: var(--sp-4);
+    border-top: 1px solid rgba(247, 245, 240, 0.28);
+  }
+
+  .v2-asym {
+    grid-template-columns: 1fr;
+  }
+  .v2-editorial-tile--tall {
+    min-height: 460px;
+  }
+
+  .v2-look,
+  .v2-story,
+  .v2-newsletter,
+  .v2-split-commerce,
+  .v2-account-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Shop sidebar becomes hidden on <=1024px; Filter button opens fullscreen drawer */
+  .v2-shop-shell {
+    grid-template-columns: 1fr;
+  }
+  .v2-sidebar {
+    display: none !important;
+  }
+  .v2-density {
+    display: none;
+  }
+
+  .v2-grid,
+  .v2-grid[data-cols="4"] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .v2-journal-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .v2-social-strip {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .v2-search__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .v2-search__meta {
+    grid-template-columns: 1fr;
+  }
+
+  .v2-pdp__grid {
+    grid-template-columns: 1fr;
+  }
+  .v2-pdp__info {
+    position: static;
+  }
+  /* Mobile swipeable horizontal scroll-snap gallery */
+  .v2-pdp__plates {
+    flex-direction: row;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 0;
+    margin-inline: calc(var(--gutter) * -1);
+  }
+  .v2-pdp__plate {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --nav-h: 64px;
+  }
+
+  .v2-util-label {
+    display: none;
+  }
+  .v2-utils {
+    gap: var(--sp-2);
+  }
+
+  .v2-grid,
+  .v2-grid[data-cols="2"],
+  .v2-grid[data-cols="3"],
+  .v2-grid[data-cols="4"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--sp-4);
+    row-gap: var(--sp-8);
+  }
+
+  .v2-card__quick {
+    display: none;
+  }
+  .v2-card__row {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .v2-swatch {
+    width: 16px;
+    height: 11px;
+  }
+
+  .v2-footer__top {
+    grid-template-columns: 1fr 1fr;
+  }
+  .v2-footer__brand-col,
+  .v2-footer__news-col {
+    grid-column: 1 / -1;
+  }
+
+  .v2-journal-row,
+  .v2-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .v2-look-item {
+    grid-template-columns: 64px 1fr;
+  }
+
+  .v2-newsletter__form {
+    flex-direction: column;
+  }
+
+  .v2-editorial-tile--panorama {
+    aspect-ratio: 4 / 3;
+  }
+
+  .v2-mobile-pdp-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--sp-4);
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 12px var(--gutter);
+    background-color: var(--v2-ivory);
+    border-top: 1px solid var(--v2-stone);
+    z-index: 60;
+  }
+  body.v2-has-sticky-pdp {
+    padding-bottom: 72px;
+  }
+}
+
+@media (max-width: 430px) {
+  .v2-brand {
+    font-size: 1.3rem;
+    letter-spacing: 0.16em;
+  }
+  .v2-grid,
+  .v2-grid[data-cols="2"],
+  .v2-grid[data-cols="3"],
+  .v2-grid[data-cols="4"] {
+    column-gap: 12px;
+  }
+  .v2-footer__top {
+    grid-template-columns: 1fr;
+  }
+}

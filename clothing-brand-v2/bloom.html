@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bloom Collection — KÉVOR</title>
+  <meta name="description" content="Bloom in every shade. Shop KÉVOR's signature linen co-ord sets, V-yoke maxi skirts, and pastel botanical resort pieces.">
+  <link rel="icon" type="image/png" href="assets/icons/kevor-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/reset.css"><link rel="stylesheet" href="css/typography.css"><link rel="stylesheet" href="css/layout.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/pages/shop.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="bloom" data-nav="bloom">
+  <div id="v2-header-mount"></div>
+
+  <main id="main" class="v2-enter">
+    <section class="wrap" style="padding-bottom:var(--sp-20);">
+      <header class="v2-shop-hero" style="display:grid; grid-template-columns:1.2fr 0.8fr; gap:var(--sp-8); align-items:end;">
+        <div>
+          <span class="kicker"><span class="kicker__num">01</span> Signature Capsule</span>
+          <h1 class="heading-editorial" style="margin-top:8px;">The <em>Bloom</em> Collection</h1>
+        </div>
+        <p class="muted">Bloom in every shade—breathable linen co-ord sets, sculpted V-yoke maxi skirts, and soft botanical hues in Pearl Oat, Dusty Rose, and Eucalyptus Sage.</p>
+      </header>
+
+      <div class="v2-shop-bar">
+        <div class="v2-shop-cats">
+          <button type="button" class="v2-cat-tab is-active" data-v2-tab="all">All Bloom</button>
+          <button type="button" class="v2-cat-tab" data-v2-tab="Co-Ord Sets">Co-Ord Sets</button>
+          <button type="button" class="v2-cat-tab" data-v2-tab="Tops">Tops</button>
+        </div>
+        <div class="v2-shop-tools">
+          <span class="meta-sm" id="v2-shop-count">Loading...</span>
+          <button type="button" class="v2-tool-btn" id="v2-filter-toggle">Filters <span class="v2-count-pill" id="v2-filter-badge" style="display:none;">0</span></button>
+          <div class="v2-density">
+            <button type="button" class="v2-density__btn" data-density="2">II</button>
+            <button type="button" class="v2-density__btn is-active" data-density="3">III</button>
+            <button type="button" class="v2-density__btn" data-density="4">IV</button>
+          </div>
+          <select id="v2-sort-select" class="v2-sort-select" aria-label="Sort">
+            <option value="recommended">Sort: Curated</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="v2-chips" id="v2-active-chips"></div>
+      <div class="v2-shop-shell" id="v2-shop-shell">
+        <aside class="v2-sidebar">
+          <div class="v2-sidebar__head"><span class="kicker">Refine Bloom</span><button type="button" class="meta-sm" data-v2-reset style="text-decoration:underline;">Reset</button></div>
+          <div id="v2-sidebar-body"></div>
+        </aside>
+        <div><div class="v2-grid" id="v2-shop-grid" data-cols="3"></div></div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="v2-drawer v2-drawer--right" id="v2-mobile-filter-drawer" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="v2-drawer__head"><h2 class="v2-drawer__title">Refine Bloom</h2><button type="button" class="v2-drawer__close" id="v2-mobile-filter-close">&times;</button></div>
+    <div class="v2-drawer__body" id="v2-mobile-filter-body"></div>
+    <div class="v2-drawer__foot" style="display:grid; grid-template-columns:1fr 1.4fr; gap:10px;">
+      <button type="button" class="v2-btn v2-btn--outline v2-btn--sm" data-v2-reset>Reset</button>
+      <button type="button" class="v2-btn v2-btn--solid v2-btn--sm" id="v2-mobile-filter-apply">Apply</button>
+    </div>
+  </aside>
+
+  <div id="v2-footer-mount"></div>
+  <script src="js/bundle.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — KÉVOR</title>
+  <meta name="description" content="Sign in to your KÉVOR demonstration account.">
+  <link rel="icon" type="image/png" href="assets/icons/kevor-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/reset.css"><link rel="stylesheet" href="css/typography.css"><link rel="stylesheet" href="css/layout.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/pages/commerce.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="login">
+  <div id="v2-header-mount"></div>
+  <main id="main" class="wrap v2-enter">
+    <div class="v2-auth-wrap">
+      <span class="kicker">Member Portal</span>
+      <h1 class="heading-section" style="margin:6px 0 10px;">Sign <em>In</em></h1>
+      <p class="muted" style="margin-bottom:20px;">Preview the demonstration account dashboard. No passwords are stored.</p>
+      <form id="v2-login-form" style="display:flex; flex-direction:column; gap:14px;" novalidate>
+        <div class="v2-field"><label class="v2-label" for="v2-login-email">Email Address</label><input class="v2-input" id="v2-login-email" type="email" placeholder="nadia@example.com" required></div>
+        <div class="v2-field"><label class="v2-label" for="v2-login-pw">Password (Demo Placeholder)</label><input class="v2-input" id="v2-login-pw" type="password" autocomplete="off"></div>
+        <button type="submit" class="v2-btn v2-btn--solid v2-btn--full" style="margin-top:6px;">Enter Demo Account</button>
+      </form>
+      <p class="meta-sm" style="text-align:center; margin-top:20px;">New to KÉVOR? <a href="register.html" style="text-decoration:underline; color:var(--v2-charcoal);">Create an account</a></p>
+    </div>
+  </main>
+  <div id="v2-footer-mount"></div>
+  <script src="js/bundle.js" defer></script>
+</body>
+</html>
